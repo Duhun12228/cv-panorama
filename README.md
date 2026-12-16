@@ -13,7 +13,7 @@ pip install -r requirements.txt
 
 | 경로 | 내용 |
 |---|---|
-| `videos/` | 원본 영상 Set1.mp4, Set2.mp4 (용량 문제로 저장소 제외, 링크: `<클라우드 링크>`) |
+| `videos/` | 원본 영상 Set1.mp4, Set2.mp4 (용량 문제로 저장소 제외, [Google Drive](https://drive.google.com/drive/folders/1yS6uziLF7U2M2gMCojcwEjfePdC4kBS7?usp=sharing)) |
 | `Set1_frames/`, `Set2_frames/` | 추출 프레임 + summary.json |
 | `Set1_every{5,15,30,60}/` | E7용 프레임 |
 | `checkpoints.json` | 쌍별 수동 체크포인트 5점 |
