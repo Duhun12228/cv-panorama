@@ -1,0 +1,7 @@
+videos/
+__pycache__/
+~$*
+*.tmp
+*.docx
+Computer Vision - Term Project*.pdf
+.vscode/

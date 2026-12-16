@@ -1,0 +1,5 @@
+warp,interp,holes_frame0,holes_frame1,holes_frame2,holes_frame3,holes_pct_frame0,holes_pct_frame1,holes_pct_frame2,holes_pct_frame3,holes_panorama,holes_pct_panorama,seconds
+forward,nearest,1104232,0,1130721,2121997,56.63,0.0,56.84,74.53,2835088,57.16,4.2
+forward,bilinear,279771,0,270038,1137313,14.35,0.0,13.57,39.95,1120670,22.59,10.7
+inverse,nearest,0,0,0,0,0.0,0.0,0.0,0.0,0,0.0,5.7
+inverse,bilinear,0,0,0,0,0.0,0.0,0.0,0.0,0,0.0,10.1
